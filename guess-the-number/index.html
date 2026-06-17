@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Guess the number</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Guess the number <button id="toggle"></button></h1>
+    <h2 id="instruction">
+      Guess the secret number (between 1 and 100) in as few attempts as
+      possible.
+    </h2>
+    <h3>Click Reset to change the secret number</h3>
+    <h4>Pick a difficulty level below. It is set to medium by default</h4>
+    <div class="container">
+      <div class="leftSide">
+        <div id="difficultyLevel" class="difficultyLevel">
+          <button class="btn">Easy(1-50)</button>
+          <button class="btn">Medium(1-100)</button>
+          <button class="btn">Difficult(1-500)</button>
+        </div>
+
+        <input
+          type="number"
+          name="userInput"
+          id="userInput"
+          min="1"
+          max="100"
+          placeholder="Your Guess"
+        />
+        <button type="submit" id="btn" disabled>Submit</button>
+        <p id="outcomes"></p>
+        <p id="attempts"></p>
+        <button class="details" id="details">Show Number (Optional)</button>
+        <p class="hide" id="randomNumber"></p>
+      </div>
+      <div class="rightSide"></div>
+    </div>
+
+    <button type="reset" id="resetBtn">Reset</button>
+    <script src="script.js"></script>
+  </body>
+</html>
